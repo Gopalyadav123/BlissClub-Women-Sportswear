@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlissClub — Women Sportswear</title>
+
+  <!-- main CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- optional: font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+ <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#">BlissClub</a>
+      <p class="tagline">Premium women’s sportswear — performance & style</p>
+      <img src="img/home.jpg" class="home-img" alt="">
+    </div>
+</header>
+
+
+  <main class="wrap main-content">
+    <section class="intro">
+      <h1>Collections</h1>
+      <p class="lead">High-quality, breathable, and stylish activewear. Hover to see details — click to view larger.</p>
+    </section>
+
+    <!-- gallery -->
+    <section class="gallery" aria-label="Product gallery">
+      <!-- card format: data attributes used for lightbox -->
+      <figure class="card" tabindex="0" 
+    data-full="img/leging.jpg" 
+    data-title="Core Leggings" 
+    data-desc="High-waist, breathable fabric.">
+
+  <img src="img/leggins.jpg" alt="Core Leggings — high waist leggings">
+
+  <figcaption>
+    <h3>Core Leggings</h3>
+    <p>High-waist, breathable fabric</p>
+  </figcaption>
+</figure>
+
+     <figure class="card" tabindex="0" 
+    data-full="img/top.jpg" 
+    data-title="Flex Top" 
+    data-desc="Soft stretch for yoga & cardio.">
+
+  <img src="img/top.jpg" alt="Flex Top — women's yoga top">
+
+  <figcaption>
+    <h3>Flex Top</h3>
+    <p>Soft stretch for yoga & cardio</p>
+  </figcaption>
+</figure>
+<figure class="card" tabindex="0" 
+    data-full="img/jacket.jpg" 
+    data-title="Trail Jacket" 
+    data-desc="Windproof and water-resistant.">
+
+  <img src="img/jacket.jpg" alt="Trail Jacket — windproof jacket">
+
+  <figcaption>
+    <h3>Trail Jacket</h3>
+    <p>Windproof and water-resistant</p>
+  </figcaption>
+</figure>
+
+<figure class="card" tabindex="0" 
+    data-full="img/shorts.jpg" 
+    data-title="Trail Jacket" 
+    data-desc="Windproof and water-resistant.">
+
+  <img src="img/shorts.jpg" alt="Trail Jacket — windproof jacket">
+
+  <figcaption>
+    <h3>Bootmwear shorts</h3>
+    <p>Soft and Comfort</p>
+  </figcaption>
+</figure>
+
+   
+    </section>
+  </main>
+
+  <!-- lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lb-close" aria-label="Close (Esc)">✕</button>
+    <div class="lb-inner">
+      <img class="lb-img" src="" alt="">
+      <div class="lb-caption">
+        <h3 class="lb-title"></h3>
+        <p class="lb-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> BlissClub — Crafted with care</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
